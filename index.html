@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dimcon Dispatch — Arctic Starlight New Year 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root{--body:#475569;--muted:#64748b;--border:#e2e8f0;--blue:#2563eb}
+*{box-sizing:border-box}
+body{margin:0;padding:28px 14px 48px;background:#eef4fb;font-family:'Plus Jakarta Sans',Arial,sans-serif;color:var(--body);-webkit-font-smoothing:antialiased}
+.email{max-width:760px;margin:0 auto 28px;position:relative;overflow:hidden;background:#fff;border:1px solid #cbd5e1;border-radius:20px;box-shadow:0 28px 64px rgba(11,29,58,.18)}
+.email:before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#0b1d3a 0%,#38bdf8 38%,#fde68a 72%,#d97706 100%);z-index:2}
+.masthead{padding:22px 36px 18px;display:flex;justify-content:space-between;align-items:center;gap:16px;background:linear-gradient(120deg,#040b1a 0%,#0b1d3a 100%);border-bottom:1px solid rgba(253,230,138,.28)}
+.brand-logo{display:block;width:205px;max-width:58%;height:auto;object-fit:contain;background:#fff;padding:6px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.28)}
+.edition{text-align:right;font-size:10px;line-height:1.6;letter-spacing:1.2px;text-transform:uppercase;color:#bae6fd;font-weight:600}
+.block{padding:28px 38px;border-bottom:1px solid #e2e8f0;background:#fff}
+.block:nth-of-type(even){background:linear-gradient(180deg,#f0f9ff 0%,#fff 100%)}
+.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#0369a1;font-weight:700;margin-bottom:12px}
+.block h3{font-family:Georgia,serif;font-size:23px;font-weight:normal;margin:0 0 12px;color:#0b1d3a}
+.block p{font-size:13px;line-height:1.75;color:#334155;margin:0 0 12px}
+.block p:last-child{margin-bottom:0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}
+.card{background:#fff;border:1px solid #dbeafe;border-radius:16px;padding:18px;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card .tag{font-size:9px;letter-spacing:1.5px;font-weight:700;text-transform:uppercase;color:#0369a1;margin:8px 0 6px}
+.card h4{font-size:15px;line-height:1.35;margin:0 0 7px;color:#0b1d3a}
+.card p{font-size:12px;line-height:1.6;color:#334155;margin:0}
+.card:hover{transform:translateY(-4px);border-color:#d97706;box-shadow:0 14px 30px rgba(2,132,199,.12)}
+.article-list{display:grid;gap:0}
+.article{padding:18px 0;border-bottom:1px solid #e2e8f0}
+.article:first-child{padding-top:2px}.article:last-child{border-bottom:0;padding-bottom:0}
+.article .category{font-size:9px;letter-spacing:1.6px;color:#0369a1;font-weight:700;text-transform:uppercase}
+.article h4{font-size:17px;line-height:1.35;margin:7px 0;color:#0b1d3a}
+.article p{font-size:12px;line-height:1.65;color:#334155;margin:0 0 8px}
+.link{color:#0369a1;text-decoration:none;border-bottom:1px solid rgba(3,105,161,.35);padding-bottom:1px;font-size:12px;font-weight:700}
+.event{display:grid;grid-template-columns:82px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e2e8f0}
+.event:last-child{border:0}
+.event h4{color:#0b1d3a}
+.date{background:linear-gradient(145deg,#0284c7,#0b1d3a);color:#fff;text-align:center;padding:12px 6px;border-radius:12px}
+.date b{font-size:20px;display:block}.date span{font-size:9px;letter-spacing:1px;text-transform:uppercase;opacity:.9}
+.footer{padding:28px 38px;text-align:center;color:#e2e8f0;font-size:11px;line-height:1.8;background:linear-gradient(180deg,#040b1a 0%,#020611 100%);border-top:2px solid rgba(253,230,138,.32)}
+.footer strong{font-size:14px;letter-spacing:1.5px;color:#fde68a;display:block;margin-bottom:6px}
+.footer b{color:#fde68a}.footer a{color:#7dd3fc;text-decoration:none;font-weight:600}
+.pill{display:inline-block;padding:5px 11px;border-radius:999px;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;background:#eff6ff;color:#2563eb;border:1px solid #dbeafe}
+.pill-dark{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.2)}
+
+
+@keyframes nyeTwinkle{0%,100%{opacity:.25;transform:scale(.85)}50%{opacity:1;transform:scale(1.22)}}
+@keyframes nyeBubble{0%{transform:translateY(12px) scale(.7);opacity:0}30%{opacity:.95}100%{transform:translateY(-36px) scale(1.15);opacity:0}}
+@keyframes nyeShimmer{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes nyeSnowFall{0%{transform:translateY(-18px) translateX(0);opacity:0}15%{opacity:.92}50%{transform:translateY(145px) translateX(10px);opacity:.85}85%{opacity:.85}100%{transform:translateY(310px) translateX(-8px);opacity:0}}
+.nye-star{animation:nyeTwinkle 2.8s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+.nye-star.s2{animation-delay:.7s}.nye-star.s3{animation-delay:1.4s}.nye-star.s4{animation-delay:2.1s}
+.nye-burst{animation:nyeTwinkle 3.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+.nye-burst.b2{animation-delay:1.6s}
+.nye-snow{animation:nyeSnowFall 6.5s linear infinite}
+.nye-snow.f2{animation-duration:8s;animation-delay:1.2s}.nye-snow.f3{animation-duration:7.2s;animation-delay:2.5s}
+.nye-snow.f4{animation-duration:9s;animation-delay:3.8s}.nye-snow.f5{animation-duration:6.8s;animation-delay:4.6s}
+.nye-bubble{animation:nyeBubble 3.2s ease-in infinite;transform-origin:center;transform-box:fill-box}
+.nye-bubble.d2{animation-delay:.9s}.nye-bubble.d3{animation-delay:1.8s}.nye-bubble.d4{animation-delay:2.4s}
+
+/* D9: Arctic Starlight & Gold NYE Variant (Inspired by Tab 07's Winter Wonderland) */
+#d9 .email{
+  background:#f8fbff;border-color:#cbd5e1;
+  box-shadow:0 28px 64px rgba(11,29,58,.18);
+}
+#d9 .email:before{
+  height:5px;
+  background:linear-gradient(90deg,#0b1d3a 0%,#38bdf8 38%,#fde68a 72%,#d97706 100%);
+}
+#d9 .masthead{
+  background:linear-gradient(120deg,#040b1a 0%,#0b1d3a 100%);
+  border-bottom:1px solid rgba(253,230,138,.28);
+}
+#d9 .brand-logo{background:#ffffff;padding:6px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.28)}
+#d9 .edition{color:#bae6fd}
+#d9 .arc-hero{
+  padding:46px 38px 42px;text-align:center;color:#ffffff;position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 20% 22%, rgba(56,189,248,.28), transparent 38%),
+    radial-gradient(circle at 82% 20%, rgba(253,230,138,.24), transparent 40%),
+    linear-gradient(160deg,#040b1a 0%,#0b1d3a 58%,#172554 100%);
+  border-bottom:2px solid rgba(253,230,138,.38);
+}
+.arc-year{
+  display:inline-block;font-size:52px;font-weight:900;letter-spacing:-1.5px;line-height:1;margin:10px 0 6px;
+  background:linear-gradient(90deg,#e0f2fe 0%,#fde68a 35%,#ffffff 55%,#38bdf8 78%,#fde68a 100%);
+  background-size:240% auto;-webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:nyeShimmer 5s ease infinite;
+  filter:drop-shadow(0 6px 20px rgba(56,189,248,.35));
+}
+#d9 .arc-hero h2{font-size:31px;line-height:1.12;letter-spacing:-.7px;margin:8px auto 12px;max-width:590px;color:#ffffff}
+#d9 .arc-hero p{font-size:14px;line-height:1.7;color:#e0f2fe;margin:0 auto 18px;max-width:540px}
+#d9 .arc-meta{
+  display:inline-flex;gap:14px;flex-wrap:wrap;justify-content:center;
+  padding:9px 18px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  background:rgba(14,116,144,.38);border:1px solid rgba(253,230,138,.45);color:#fef3c7;
+}
+#d9 .arc-scene-wrap{
+  margin:24px 38px 0;border-radius:20px;overflow:hidden;position:relative;
+  border:2px solid #93c5fd;box-shadow:0 22px 48px rgba(11,29,58,.24);
+  background:linear-gradient(155deg,#040b1a 0%,#0b1d3a 60%,#172554 100%);
+}
+#d9 .block{background:#ffffff;border-bottom:1px solid #e2e8f0}
+#d9 .block:nth-of-type(even){background:linear-gradient(180deg,#f0f9ff 0%,#ffffff 100%)}
+#d9 .eyebrow{color:#0369a1}
+#d9 .block h3{color:#0b1d3a}
+#d9 .block p{color:#334155}
+#d9 .arc-transition{
+  display:flex;align-items:center;justify-content:center;gap:14px;margin:18px 0 4px;
+  padding:12px 18px;border-radius:12px;
+  background:linear-gradient(90deg,#f0f9ff,#fef3c7,#f0f9ff);
+  border:1px solid #bae6fd;font-weight:800;font-size:13px;letter-spacing:1.2px;color:#0b1d3a;
+}
+#d9 .arc-transition span{color:#d97706;font-size:16px}
+#d9 .pillar-card{border-color:#bae6fd;border-top-color:#0284c7}
+#d9 .pillar-card.gold{border-top-color:#d97706}
+#d9 .pillar-card.ice{border-top-color:#38bdf8}
+#d9 .nye-icon{background:linear-gradient(135deg,#e0f2fe,#bae6fd);border-color:#38bdf8}
+#d9 .card{border-color:#dbeafe;border-radius:16px;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+#d9 .card .tag{color:#0369a1}
+#d9 .card h4{color:#0b1d3a}
+#d9 .card p{color:#334155}
+#d9 .card:hover{transform:translateY(-4px);border-color:#d97706;box-shadow:0 14px 30px rgba(2,132,199,.12)}
+#d9 .event h4{color:#0b1d3a}
+#d9 .date{background:linear-gradient(145deg,#0284c7,#0b1d3a)}
+#d9 .arc-closing{
+  border-radius:20px;padding:34px 26px;text-align:center;color:#ffffff;position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 86% 18%, rgba(56,189,248,.28), transparent 40%),
+    radial-gradient(circle at 14% 82%, rgba(253,230,138,.25), transparent 42%),
+    linear-gradient(150deg,#0b1d3a 0%,#040b1a 100%);
+  border:2px solid rgba(253,230,138,.45);box-shadow:0 18px 42px rgba(11,29,58,.24);
+}
+#d9 .block .arc-closing h3{font-family:Georgia,serif;font-size:25px;margin:8px 0 10px;color:#ffffff!important;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+#d9 .block .arc-closing p{margin:0 auto 16px;max-width:540px;font-size:13.5px;line-height:1.75;color:#e0f2fe!important}
+#d9 .footer{background:linear-gradient(180deg,#040b1a 0%,#020611 100%);border-top:2px solid rgba(253,230,138,.32);color:#e2e8f0}
+#d9 .footer strong,#d9 .footer b{color:#fde68a}
+#d9 .footer a{color:#7dd3fc}
+
+
+@media(max-width:600px){
+ body{padding:10px 6px 24px}
+ .masthead{padding:18px 18px 15px;gap:10px}
+ .brand-logo{width:150px;padding:5px 8px}
+ .edition{font-size:8px;letter-spacing:.7px}
+ #d9 .arc-hero{padding:38px 18px 32px}
+ #d9 .arc-hero h2{font-size:25px}
+ .arc-year{font-size:44px}
+ #d9 .arc-meta{font-size:9px;gap:7px;padding:8px 10px}
+ #d9 .arc-scene-wrap{margin:16px 12px 0}
+ .block{padding:23px 18px}
+ .grid,.pillar-3{grid-template-columns:1fr}
+ .event{grid-template-columns:64px 1fr;gap:12px}
+ #d9 .arc-closing{padding:28px 16px}
+ .footer{padding:24px 16px}
+}
+@media(prefers-reduced-motion:reduce){.nye-star,.nye-burst,.arc-year,.nye-bubble,.nye-snow{animation:none!important}.card{transition:none!important}}
+
+</style>
+</head>
+<body>
+<section id="d9">
+
+<article class="email">
+<header class="masthead"><img class="brand-logo" src="data:image/webp;base64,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" alt="Dimcon logo"><div class="edition">ARCTIC STARLIGHT EDITION<br>NEW YEAR’S EVE · DEC 2026</div></header>
+
+<section class="arc-hero">
+  <svg class="nye-sky" viewBox="0 0 760 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <!-- Left Frosted Pine Tree -->
+    <g transform="translate(26,155)" opacity=".92">
+      <polygon points="48,12 16,66 80,66" fill="#0e7490"/>
+      <polygon points="48,46 8,110 88,110" fill="#0284c7"/>
+      <polygon points="48,84 0,158 96,158" fill="#1e3a8a"/>
+      <path d="M48,12 L34,34 Q48,40 62,34 Z" fill="#ffffff" opacity=".9"/>
+      <rect x="41" y="158" width="14" height="22" fill="#475569"/>
+      <polygon class="nye-star" points="48,0 51,9 60,9 53,14 55,23 48,18 41,23 43,14 36,9 45,9" fill="#fde68a"/>
+      <circle class="nye-star s2" cx="38" cy="54" r="3" fill="#fde68a"/><circle class="nye-star s3" cx="58" cy="78" r="3" fill="#7dd3fc"/>
+      <circle class="nye-star s4" cx="32" cy="100" r="3" fill="#ffffff"/><circle class="nye-star" cx="62" cy="130" r="3.5" fill="#fde68a"/>
+    </g>
+    <!-- Right Frosted Pine Tree -->
+    <g transform="translate(638,155)" opacity=".92">
+      <polygon points="48,12 16,66 80,66" fill="#0e7490"/>
+      <polygon points="48,46 8,110 88,110" fill="#0284c7"/>
+      <polygon points="48,84 0,158 96,158" fill="#1e3a8a"/>
+      <path d="M48,12 L34,34 Q48,40 62,34 Z" fill="#ffffff" opacity=".9"/>
+      <rect x="41" y="158" width="14" height="22" fill="#475569"/>
+      <polygon class="nye-star s2" points="48,0 51,9 60,9 53,14 55,23 48,18 41,23 43,14 36,9 45,9" fill="#fde68a"/>
+      <circle class="nye-star" cx="58" cy="54" r="3" fill="#fde68a"/><circle class="nye-star s4" cx="36" cy="78" r="3" fill="#7dd3fc"/>
+      <circle class="nye-star s3" cx="62" cy="100" r="3" fill="#ffffff"/><circle class="nye-star s2" cx="34" cy="130" r="3.5" fill="#fde68a"/>
+    </g>
+    <!-- Ice-Blue & Gold Fireworks -->
+    <g class="nye-burst" stroke="#fde68a" stroke-width="1.6" stroke-linecap="round" opacity=".68">
+      <line x1="145" y1="68" x2="145" y2="34"/><line x1="145" y1="68" x2="145" y2="102"/>
+      <line x1="145" y1="68" x2="111" y2="68"/><line x1="145" y1="68" x2="179" y2="68"/>
+      <line x1="145" y1="68" x2="121" y2="44"/><line x1="145" y1="68" x2="169" y2="92"/>
+      <line x1="145" y1="68" x2="169" y2="44"/><line x1="145" y1="68" x2="121" y2="92"/>
+    </g>
+    <g class="nye-burst b2" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round" opacity=".68">
+      <line x1="615" y1="74" x2="615" y2="40"/><line x1="615" y1="74" x2="615" y2="108"/>
+      <line x1="615" y1="74" x2="581" y2="74"/><line x1="615" y1="74" x2="649" y2="74"/>
+      <line x1="615" y1="74" x2="591" y2="50"/><line x1="615" y1="74" x2="639" y2="98"/>
+      <line x1="615" y1="74" x2="639" y2="50"/><line x1="615" y1="74" x2="591" y2="98"/>
+    </g>
+    <!-- Falling Snow -->
+    <g fill="#ffffff">
+      <circle class="nye-snow" cx="88" cy="10" r="2.8"/><circle class="nye-snow f2" cx="176" cy="10" r="2.2"/>
+      <circle class="nye-snow f3" cx="248" cy="10" r="3.1"/><circle class="nye-snow f4" cx="332" cy="10" r="2.4"/>
+      <circle class="nye-snow f5" cx="425" cy="10" r="3.0"/><circle class="nye-snow f2" cx="512" cy="10" r="2.5"/>
+      <circle class="nye-snow f3" cx="595" cy="10" r="2.9"/><circle class="nye-snow f4" cx="678" cy="10" r="2.2"/>
+    </g>
+  </svg>
+  <div class="nye-hero-inner">
+    <span class="pill pill-dark" style="border-color:rgba(125,211,252,.4);color:#e0f2fe">❄️ Arctic Starlight · New Year’s Eve ✨</span>
+    <div class="arc-year">2027</div>
+    <h2>Ringing in the New Year: Gratitude, Reflections & Office Celebrations.</h2>
+    <p>As 2026 draws to a close, we are celebrating the milestones we achieved together, sharing how our teams rang in the New Year at the office, and stepping into 2027 with clarity.</p>
+    <div class="arc-meta"><span>December 31, 2026</span> · <span>Edison, NJ & Global Teams</span> · <span>Hello 2027</span></div>
+  </div>
+</section>
+
+<div class="arc-scene-wrap">
+  <svg class="nye-scene-svg" viewBox="0 0 684 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arctic starlight winter wonderland with frosted pine trees, midnight clock, and champagne flutes">
+    <defs>
+      <linearGradient id="arcSkyGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#040b1a"/><stop offset="52%" stop-color="#0b1d3a"/><stop offset="100%" stop-color="#172554"/>
+      </linearGradient>
+      <linearGradient id="arcAurora" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+        <stop offset="45%" stop-color="#38bdf8" stop-opacity=".28"/>
+        <stop offset="75%" stop-color="#fde68a" stop-opacity=".22"/>
+        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <rect width="684" height="260" fill="url(#arcSkyGrad)"/>
+    <path d="M0 78 Q170 28 342 74 T684 58 L684 126 Q510 92 342 120 T0 112 Z" fill="url(#arcAurora)"/>
+    <!-- Snowy Rolling Hills -->
+    <path d="M0 218 Q165 186 342 214 T684 206 L684 260 L0 260 Z" fill="#e0f2fe" opacity=".95"/>
+    <path d="M0 232 Q220 205 440 228 T684 222 L684 260 L0 260 Z" fill="#ffffff"/>
+    <!-- Left Frosted Trees -->
+    <g transform="translate(36,94)">
+      <polygon points="44,12 14,62 74,62" fill="#0e7490"/><polygon points="44,44 6,102 82,102" fill="#0284c7"/>
+      <polygon points="44,78 0,136 88,136" fill="#1e3a8a"/><path d="M44,12 L31,34 Q44,40 57,34 Z" fill="#ffffff"/>
+      <rect x="38" y="136" width="12" height="16" fill="#475569"/>
+      <polygon class="nye-star" points="44,0 47,8 55,8 49,13 51,21 44,16 37,21 39,13 33,8 41,8" fill="#fde68a"/>
+      <circle class="nye-star s2" cx="34" cy="52" r="3" fill="#fde68a"/><circle class="nye-star s3" cx="54" cy="76" r="3" fill="#7dd3fc"/>
+    </g>
+    <!-- Right Frosted Trees -->
+    <g transform="translate(560,94)">
+      <polygon points="44,12 14,62 74,62" fill="#0e7490"/><polygon points="44,44 6,102 82,102" fill="#0284c7"/>
+      <polygon points="44,78 0,136 88,136" fill="#1e3a8a"/><path d="M44,12 L31,34 Q44,40 57,34 Z" fill="#ffffff"/>
+      <rect x="38" y="136" width="12" height="16" fill="#475569"/>
+      <polygon class="nye-star s2" points="44,0 47,8 55,8 49,13 51,21 44,16 37,21 39,13 33,8 41,8" fill="#fde68a"/>
+      <circle class="nye-star" cx="54" cy="52" r="3" fill="#fde68a"/><circle class="nye-star s4" cx="34" cy="76" r="3" fill="#7dd3fc"/>
+    </g>
+    <!-- Center Midnight Clock & Flutes -->
+    <g transform="translate(272,34)">
+      <circle cx="70" cy="68" r="46" fill="rgba(4,11,26,.78)" stroke="#fde68a" stroke-width="2.5"/>
+      <circle cx="70" cy="68" r="38" fill="none" stroke="rgba(125,211,252,.45)" stroke-width="1" stroke-dasharray="3 5"/>
+      <line x1="70" y1="68" x2="70" y2="38" stroke="#fde68a" stroke-width="2.8" stroke-linecap="round"/>
+      <line x1="70" y1="68" x2="84" y2="48" stroke="#7dd3fc" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="70" cy="68" r="4" fill="#fde68a"/>
+      <circle class="nye-bubble" cx="46" cy="22" r="2.8" fill="#fde68a"/>
+      <circle class="nye-bubble d2" cx="92" cy="20" r="2.4" fill="#7dd3fc"/>
+      <circle class="nye-bubble d3" cx="70" cy="14" r="3" fill="#ffffff"/>
+    </g>
+    <!-- Snowflakes -->
+    <g fill="#ffffff" opacity=".9">
+      <circle class="nye-snow" cx="75" cy="8" r="2.5"/><circle class="nye-snow f2" cx="185" cy="8" r="2.2"/>
+      <circle class="nye-snow f3" cx="342" cy="8" r="2.8"/><circle class="nye-snow f4" cx="495" cy="8" r="2.2"/>
+      <circle class="nye-snow f5" cx="615" cy="8" r="2.6"/>
+    </g>
+    <rect x="177" y="216" width="330" height="28" rx="14" fill="rgba(4,11,26,.84)" stroke="rgba(125,211,252,.55)"/>
+    <text x="342" y="234" text-anchor="middle" fill="#e0f2fe" font-family="Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4">ARCTIC STARLIGHT · COUNTDOWN TO 2027</text>
+  </svg>
+</div>
+
+<section class="block">
+  <div class="eyebrow">Why we celebrate</div>
+  <h3>Honouring the people and partnerships behind the year</h3>
+  <p>New Year’s Eve is more than a change on the calendar—it is a moment to pause, reflect on how far we have come, and appreciate every team member, client and partner who made 2026 meaningful. Across complex cloud rollouts, AI initiatives and everyday problem-solving, our progress has always been driven by people working together.</p>
+  <div class="arc-transition">2026 MILESTONES <span>❄️ → ✨</span> 2027 HORIZONS</div>
+</section>
+<section class="block">
+  <div class="eyebrow">What we want to share</div>
+  <h3>Stepping into 2027 with clarity, warmth and ambition</h3>
+  <p>Looking back on 2026, we are proud of the trust our clients placed in Dimcon and the dedication our teams showed every day. Looking ahead to 2027, our focus remains clear: helping organisations simplify transformation with practical AI, connected cloud platforms and dependable long-term support.</p>
+  <div class="pillar-3">
+    <div class="pillar-card"><div class="nye-icon">🥂</div><h4>Gratitude</h4><p>Thank you to our clients, partners and colleagues for making 2026 a year of shared growth.</p></div>
+    <div class="pillar-card gold"><div class="nye-icon">🚀</div><h4>Momentum</h4><p>Carrying forward the lessons, accelerators and innovations built across our practices.</p></div>
+    <div class="pillar-card ice"><div class="nye-icon">❄️</div><h4>Together in 2027</h4><p>Stepping into the new year ready to solve bigger challenges with purpose and care.</p></div>
+  </div>
+</section>
+<section class="block">
+  <div class="eyebrow">How we celebrated at the office</div>
+  <h3>Highlights from our festive New Year’s Eve celebration</h3>
+  <div class="grid">
+    <div class="card"><div class="nye-icon">🎉</div><div class="tag">OFFICE GATHERING</div><h4>Year-end lunch & countdown toast</h4><p>[Our Edison, NJ office sparkled with winter decor, a celebratory year-end lunch and a countdown toast to 2027.]</p></div>
+    <div class="card"><div class="nye-icon">🏆</div><div class="tag">APPRECIATION</div><h4>Celebrating 2026 team wins</h4><p>[Leaders shared highlights from major project go-lives, new certifications and heartfelt shout-outs across consulting and engineering.]</p></div>
+    <div class="card"><div class="nye-icon">🎶</div><div class="tag">GAMES & TREATS</div><h4>Winter trivia, music & photos</h4><p>[From a lighthearted year-in-review quiz to festive treats and team photos, everyone took time to unwind and celebrate.]</p></div>
+    <div class="card"><div class="nye-icon">🌎</div><div class="tag">GLOBAL CHEERS</div><h4>Connected across time zones</h4><p>[Virtual greetings and shared holiday moments brought our US and global teams together to welcome 2027 as one Dimcon family.]</p></div>
+  </div>
+</section>
+<section class="block">
+  <div class="eyebrow">Global tech watch</div>
+  <h3>Key technology updates heading into 2027</h3>
+  <div class="article-list">
+    <div class="article"><div class="category" style="color:#0369a1">GLOBAL AI WATCH</div><h4 style="color:#0b1d3a">[Agentic AI shifts from pilots to governed enterprise workflows]</h4><p>Summarise a verified global AI milestone and what it means for automation, compliance and productivity in 2027.</p><a class="link" href="#">Source / read more →</a></div>
+    <div class="article"><div class="category" style="color:#0369a1">CLOUD & ERP</div><h4 style="color:#0b1d3a">[Next-gen cloud ERP releases & unified enterprise data platforms]</h4><p>Share a key global update across Oracle Fusion, NetSuite, Workday or Salesforce ecosystems shaping 2027 roadmaps.</p><a class="link" href="#">Source / read more →</a></div>
+    <div class="article"><div class="category" style="color:#0369a1">SECURITY & RESILIENCE</div><h4 style="color:#0b1d3a">[Stronger AI governance and zero-downtime cloud security standards]</h4><p>Brief context on a global cybersecurity or regulatory update relevant to enterprise IT leaders.</p><a class="link" href="#">Source / read more →</a></div>
+  </div>
+</section>
+<section class="block">
+  <div class="eyebrow">Looking ahead</div>
+  <h3>Upcoming Dimcon events in early 2027</h3>
+  <div class="event"><div class="date"><b>[08]</b><span>[Jan]</span></div><div><h4 style="margin:0 0 6px;font-size:15px">[2027 Kickoff Town Hall]</h4><p>[Aligning on our 2027 goals, new practice priorities and upcoming client initiatives across all teams.]</p></div></div>
+  <div class="event"><div class="date"><b>[22]</b><span>[Jan]</span></div><div><h4 style="margin:0 0 6px;font-size:15px">[Q1 Client Webinar: AI & Cloud Priorities for 2027]</h4><p>[Virtual · Practical roadmap session with Dimcon’s AI, Oracle Fusion, NetSuite and Workday leads.]</p></div></div>
+</section>
+<section class="block">
+  <div class="arc-closing">
+    <svg class="nye-sky" viewBox="0 0 684 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <circle class="nye-snow" cx="72" cy="8" r="2.2" fill="#ffffff"/>
+      <circle class="nye-snow f2" cx="188" cy="8" r="2.6" fill="#fde68a"/>
+      <circle class="nye-snow f3" cx="315" cy="8" r="2.2" fill="#7dd3fc"/>
+      <circle class="nye-snow f4" cx="465" cy="8" r="2.6" fill="#fde68a"/>
+      <circle class="nye-snow f5" cx="610" cy="8" r="2.2" fill="#ffffff"/>
+      <circle class="nye-star" cx="55" cy="175" r="2.8" fill="#fde68a"/>
+      <circle class="nye-star s2" cx="628" cy="168" r="2.8" fill="#7dd3fc"/>
+    </svg>
+    <div style="position:relative;z-index:1">
+      <span class="pill pill-dark" style="border-color:rgba(125,211,252,.45);color:#e0f2fe">❄️ Happy New Year 2027 ✨</span>
+      <h3>Wishing you a bright, healthy and joyful 2027</h3>
+      <p>As we close this chapter and welcome a brand-new year, thank you for being part of the Dimcon journey. May 2027 bring you and your loved ones warmth, good health, fresh opportunities and continued success.</p>
+      <div class="signoff" style="display:inline-block;padding:8px 18px;border-radius:999px;background:rgba(253,230,138,.14);border:1px solid rgba(253,230,138,.45);font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:#fde68a;font-weight:700">Warmest New Year Wishes · The Dimcon Team</div>
+    </div>
+  </div>
+</section>
+<footer class="footer"><strong>DIMENSION DISPATCH · ARCTIC STARLIGHT EDITION</strong>Warm wishes for a wonderful 2027 from all of us at Dimcon.<br><a href="https://www.dimensioncg.com/">dimensioncg.com</a> &nbsp;·&nbsp; <a href="https://www.dimensioncg.com/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:admin@dimcon.com">Email Dimcon</a><br><br><b>US Office</b><br>2025 Lincoln Highway, Suite #140, Edison, NJ 08817, USA<br><a href="mailto:admin@dimcon.com">admin@dimcon.com</a> &nbsp;·&nbsp; <a href="tel:+17036360933">703-636-0933</a><br><small>[Manage preferences] · Unsubscribe</small></footer>
+</article></section>
+</body>
+</html>
